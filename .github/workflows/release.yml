@@ -236,7 +236,7 @@ jobs:
       # reader wants to know is what they are about to run. syft is the tool
       # ADR 0009 names; the action is the tool.
       - name: SBOM
-        uses: anchore/sbom-action@3ad7283483fc7af8ff2b4ea19663c2d5ca935e26 # v0.24.2
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           # By digest, which is what was pushed, and with the registry
           # credentials: a new package is private until the owner says otherwise.
